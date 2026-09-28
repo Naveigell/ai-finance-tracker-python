@@ -49,9 +49,3 @@ if __name__ == "__main__":
 
     main = Main()
     main.train()
-
-    # google_drive = GoogleDrive('AI Finance Tracker Project')
-    # google_drive.setup()
-    # google_drive.add_files(pkl_paths)
-    # google_drive.add_files(json_paths)
-    # google_drive.upload()

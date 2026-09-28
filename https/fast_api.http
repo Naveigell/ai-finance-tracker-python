@@ -1,0 +1,13 @@
+### GET request to example server
+GET http://localhost:8000/api/v1/classes
+
+###
+
+POST http://127.0.0.1:8000/api/v1/predict
+Accept: application/json
+
+{
+    "text": "Gajian hari ini 1000000"
+}
+
+###
