@@ -8,7 +8,6 @@ warning.hide()
 import pandas as pd
 
 from core.parsers.token import TokenParser
-from modules.google_drive import GoogleDrive
 from trainer.models.svm import SVMModel
 from trainer.trainer import Trainer
 from utils.args import Args
@@ -49,10 +48,10 @@ if __name__ == "__main__":
     Args.parse()
 
     main = Main()
-    pkl_paths, json_paths = main.train()
+    main.train()
 
-    google_drive = GoogleDrive('AI Finance Tracker Project')
-    google_drive.setup()
-    google_drive.add_files(pkl_paths)
-    google_drive.add_files(json_paths)
-    google_drive.upload()
+    # google_drive = GoogleDrive('AI Finance Tracker Project')
+    # google_drive.setup()
+    # google_drive.add_files(pkl_paths)
+    # google_drive.add_files(json_paths)
+    # google_drive.upload()
